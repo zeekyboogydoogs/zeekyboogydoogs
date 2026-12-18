@@ -14,7 +14,8 @@
   <tr>
     <td width="50%">
 $\color{olivedrab}\large{\textsf{Fandoms}}$
-      $\color{#8AA84C}\textsf{\textsf{Battle for Dream Island, Inanimate Insanity, Warriors, Wings of Fire, My Little Pony, and more!}}$
+      ---
+    $\color{#8AA84C}\textsf{\textsf{Battle for Dream Island, Inanimate Insanity, Warriors, Wings of Fire, My Little Pony, and more!}}$
     </td>
   </tr>
 </table>
