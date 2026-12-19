@@ -1,7 +1,7 @@
 **WIP!!!**
 
 <p align="center"><img width="290" src="https://i.postimg.cc/wBqP3bfV/4783.png" /></p>
-<p align="center"> $\color{olivedrab}\textsf{\textsf{Yoyle /}}$ $\color{olivedrab}\textsf{\textsf{ Dottie}}$ $\color{olivedrab}\textsf{\textsf{⠀⠀⠀⠀SheHer}}$ </p>
+<p align="center"> <kbd> $\color{olivedrab}\textsf{\textsf{Yoyle /}}$ $\color{olivedrab}\textsf{\textsf{ Dottie}}$ $\color{olivedrab}\textsf{\textsf{⠀⠀⠀⠀SheHer}}$ </p>
 
 | $\color{olivedrab}\large{\textsf{Fandoms}}$ | $\color{olivedrab}\large{\textsf{PonyTown}}$ | $\color{olivedrab}\large{\textsf{DNI}}$ |
 | --- | --- | --- |
