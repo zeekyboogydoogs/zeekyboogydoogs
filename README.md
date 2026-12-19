@@ -1,7 +1,7 @@
 wip .. <p align="center">![](https://komarev.com/ghpvc/?username=zeekyboogydoogs&color=green&style=plastic&label=✲&abbreviated=true) </p>
 
 <p align="center"><img width="290" src="https://i.postimg.cc/wBqP3bfV/4783.png" /></p>
-<p align="center"> <kbd> $\color{olivedrab}\textsf{\textsf{Yoyle /}}$ $\color{olivedrab}\textsf{\textsf{ Dottie}}$ $\color{olivedrab}\textsf{\textsf{⠀⠀⠀⠀SheHer}}$ </p>
+<p align="center"> <kbd> $\color{olivedrab}\Large{\textsf{Yoyle /}}$ $\color{olivedrab}\Large{\textsf{ Dottie}}$ $\color{olivedrab}\Large{\textsf{⠀⠀⠀⠀SheHer}}$ </p>
 
 | $\color{olivedrab}\large{\textsf{Fandoms}}$ | $\color{olivedrab}\large{\textsf{PonyTown}}$ | $\color{olivedrab}\large{\textsf{DNI}}$ |
 | --- | --- | --- |
